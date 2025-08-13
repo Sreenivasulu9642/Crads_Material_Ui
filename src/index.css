@@ -1,0 +1,22 @@
+#box {
+  /* margin-top: px; */
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px;
+}
+
+#main {
+  padding-top: 20px;
+}
+
+body {
+  background-color: rgb(190, 185, 185);
+}
+
+#img {
+  /* width: 100%; */
+  /* background-position: center; */
+  object-fit: contain;
+}
